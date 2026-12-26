@@ -1,0 +1,1 @@
+{"dependencies":{"viem":"^2.0.0"},"description":"On-chain timestamp anchor for Bouncer verification receipts on Base. Not deployed yet.","engines":{"node":">=18"},"homepage":"https://openbounce.xyz","license":"Apache-2.0","name":"bouncer-receipt-registry","repository":{"type":"git","url":"https://github.com/OpenBounceBase/receipt-registry.git"},"type":"module","version":"0.1.0"}
